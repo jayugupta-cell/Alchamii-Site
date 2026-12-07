@@ -1,0 +1,130 @@
+export const servicePageQuery = `*[
+  _type == "servicePage" &&
+  slug.current == $slug &&
+  !(_id in path("drafts.**"))
+][0] {
+  _id,
+  title,
+  slug,
+  category,
+  subcategory,
+  serviceName,
+
+  sections[] {
+    _key,
+    _type,
+    eyebrow,
+    heading,
+    description,
+    backgroundColor,
+
+    image {
+      asset,
+      alt
+    },
+
+    infoCards[] {
+      _key,
+      heading,
+      description,
+      logo {
+        asset,
+        alt
+      }
+    },
+
+    borderCards[] {
+      _key,
+      cardTag,
+      heading,
+      description
+    },
+
+    showColorStrip,
+    colorStripSection {
+      heading,
+      description
+    },
+
+    stepscard[] {
+      _key,
+      heading,
+      description,
+      cardnumber
+    },
+
+    // Heading Description Section
+    _type == "headingDescriptionSection" => {
+      descriptions[] {
+        _key,
+        text
+      },
+      linktext,
+      linkurl,
+      showSideBox,
+      sidebox {
+        heading,
+        points
+      }
+    },
+
+    // FAQ Section
+    _type == "faqSection" => {
+      faqs[] {
+        _key,
+        question,
+        answer
+      }
+    },
+
+    // CTA Section
+    _type == "ctaSection" => {
+      backgroundColor,
+      eyebrow,
+      heading,
+      description,
+      buttonText,
+      buttonLink
+    }
+  }
+}`;
+
+
+export const blogPageQuery = `*[
+  _type == "blogPage" &&
+  slug.current == $slug &&
+  !(_id in path("drafts.**"))
+][0] {
+  _id,
+  title,
+  slug,
+  category,
+
+  sections[] {
+    _key,
+    _type,
+
+    _type == "blogHeroSection" => {
+      eyebrow,
+      heading,
+      backgroundColor,
+      descriptions,
+      buttonLink,
+      buttonText,
+      image {
+        asset,
+        alt,
+      }
+    },
+
+    _type == "blogArticle" => {
+      body[] {
+        ...,
+        _type == "image" => {
+          ...,
+          asset->
+        }
+      }
+    }
+  }
+}`;
