@@ -4,38 +4,44 @@ import type { FAQItem } from "@/app/Components/AboutFAQSection";
 export const aboutFAQs: FAQItem[] = [
   {
     id: "who-we-are",
-    question: "Who are SAIF Chartered Accountants?",
+    question: "Who is The Alchamii?",
     answer:
-      "SAIF Chartered Accountants was established in the UAE in 1994 as an auditing and accounting firm. We support businesses with audit, accounting, tax and financial advisory services.",
+      "The Alchamii is a professional accounting and business advisory firm in the UAE, helping businesses navigate financial, accounting, auditing and tax requirements with practical expertise and a client-focused approach.",
   },
   {
     id: "who-we-serve",
-    question: "Which businesses do you work with?",
+    question: "Who can benefit from The Alchamii's services?",
     answer:
-      "We work with mainland and free-zone companies, from owner-managed businesses to larger organisations with more complex financial reporting and compliance requirements.",
+      "We work with startups, SMEs, established businesses and corporate organisations across the UAE, providing financial and compliance support tailored to their business needs.",
   },
   {
     id: "services",
-    question: "What services does your firm provide?",
+    question: "What services does The Alchamii provide?",
     answer:
-      "Our services include statutory and internal audit, accounting and bookkeeping, financial reporting, VAT, Corporate Tax, transfer pricing and business advisory.",
+      "Our services include audit and assurance, accounting and bookkeeping, VAT consultancy, UAE Corporate Tax, financial reporting, tax advisory and business consultancy.",
   },
   {
-    id: "free-zone",
-    question: "Do you provide services to UAE free-zone companies?",
+    id: "uae-compliance",
+    question: "Can you help businesses with UAE tax compliance?",
     answer:
-      "Yes. We support companies across UAE free zones. The applicable audit requirements and appointment eligibility depend on the relevant authority and the individual company's circumstances.",
+      "Yes. We assist businesses with UAE VAT and Corporate Tax compliance, including registration, return preparation, tax advisory and guidance on applicable regulatory requirements.",
   },
   {
     id: "approach",
-    question: "How do you approach a new client engagement?",
+    question: "How does The Alchamii work with new clients?",
     answer:
-      "We begin by understanding the business, its activities and requirements. We then assess the scope, information needs and deliverables before agreeing on the engagement.",
+      "We begin by understanding your business structure, operations and financial requirements. Based on this assessment, we recommend suitable services and develop a practical approach to meeting your accounting, tax and compliance needs.",
+  },
+  {
+    id: "why-choose",
+    question: "Why should businesses choose The Alchamii?",
+    answer:
+      "We focus on delivering reliable professional support, clear communication and practical financial guidance. Our aim is to simplify complex accounting and tax matters so businesses can make informed decisions and focus on growth.",
   },
   {
     id: "contact",
-    question: "How can we discuss our requirements with your team?",
+    question: "How can I get started with The Alchamii?",
     answer:
-      "You can contact our team through the website enquiry form or by using the contact details provided on our Contact page. We can then understand your requirements and discuss the appropriate next steps.",
+      "You can reach out to our team through the website enquiry form or our Contact page. Share your business requirements with us, and our team will get in touch to discuss how we can assist you.",
   },
 ];

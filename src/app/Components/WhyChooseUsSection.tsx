@@ -23,7 +23,7 @@ export default function WhyChooseUsSection() {
         {/* Left Content */}
         <div className="max-w-xl">
           <Eyebrow className="mb-7 text-cyan-300">
-            WHY SAIF CHARTERED ACCOUNTANTS
+            WHY Alchamii CHARTERED ACCOUNTANTS
           </Eyebrow>
 
           <FadeUp>
