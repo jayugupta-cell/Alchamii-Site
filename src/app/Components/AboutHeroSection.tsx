@@ -24,7 +24,7 @@ export default function AboutHeroSection() {
           <span>/</span>
 
           <span className="text-[#536174]">
-            About SAIF
+            About Alchamii
           </span>
         </nav>
 

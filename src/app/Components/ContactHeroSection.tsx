@@ -115,10 +115,10 @@ export default function ContactHeroSection() {
                 </span>
 
                 <a
-                  href="tel:+97144518600"
+                  href="tel:+971 55 809 7727"
                   className="mt-1 block text-base font-semibold text-[#123B68] transition-colors hover:text-[#087F91]"
                 >
-                  +971 4 451 8600
+                  +971 55 809 7727
                 </a>
               </div>
 
@@ -129,10 +129,10 @@ export default function ContactHeroSection() {
                 </span>
 
                 <a
-                  href="mailto:info@saifaudit.com"
+                  href="jayesshguptaa@thealchamii.com"
                   className="mt-1 block break-all text-base font-semibold text-[#123B68] transition-colors hover:text-[#087F91]"
                 >
-                  info@saifaudit.com
+                  jayesshguptaa@thealchamii.com
                 </a>
               </div>
 

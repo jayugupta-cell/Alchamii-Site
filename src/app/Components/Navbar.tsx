@@ -150,13 +150,13 @@ Dubai (UAE)</IconInfo>
           {/* Email - Tablet and Desktop */}
 
           <div className="hidden md:flex">
-            <IconInfo icon={<Mail size={16} />}>Info@thealchamii.com</IconInfo>
+            <IconInfo icon={<Mail size={16} />}>jayesshguptaa@thealchamii.com</IconInfo>
           </div>
 
           {/* Phone - All Devices */}
 
           <div className="flex">
-            <IconInfo icon={<Phone size={16} />}>+971 589933678</IconInfo>
+            <IconInfo icon={<Phone size={16} />}>+971 55 809 7727</IconInfo>
           </div>
         </div>
       </div>
