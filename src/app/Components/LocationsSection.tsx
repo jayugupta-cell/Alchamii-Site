@@ -1,6 +1,6 @@
 
 import Link from 'next/link';
-import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react';
+import { ArrowRight, Phone, Mail } from 'lucide-react';
 
 import Eyebrow from '../Components/ui/Eyebrow';
 
@@ -123,7 +123,7 @@ export default function LocationsSection() {
                   className="flex items-center gap-2 hover:text-[#13AFC0]"
                 >
                   <Phone size={14} />
-                  Your office phone
+                  +971 55 809 7727
                 </a>
 
                 <a
@@ -131,7 +131,7 @@ export default function LocationsSection() {
                   className="flex items-center gap-2 hover:text-[#13AFC0]"
                 >
                   <Mail size={14} />
-                  Your business email
+                  jayesshguptaa@thealchamii.com
                 </a>
 
               </div>

@@ -101,11 +101,11 @@ function Footer() {
 
           <div className="footer-contact">
             <a href="mailto:info@alchamii.com">
-              info@alchamii.com
+              jayesshguptaa@thealchamii.com
             </a>
 
             <a href="tel:+97144518600">
-              +971 4 451 8600
+              +971 55 809 7727
             </a>
           </div>
 

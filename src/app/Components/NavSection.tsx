@@ -1,7 +1,7 @@
 
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
-import type { ReactNode } from "react";
+
 
 type NavLink = {
   label: string;

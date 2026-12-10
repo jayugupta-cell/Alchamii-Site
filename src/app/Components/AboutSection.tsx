@@ -1,5 +1,3 @@
-
-import React from 'react';
 import Eyebrow from './ui/Eyebrow';
 import FadeUp from './animations/FadeUp';
 import HighlightCard from './ui/HighlightCard';
@@ -57,7 +55,7 @@ function AboutSection() {
                   fontWeight: '500',
                 }}
               >
-                The Alchemii is a Dubai-based professional services firm
+                The Alchamii is a Dubai-based professional services firm
                 bringing together accounting, audit, taxation and business
                 advisory expertise.
               </p>

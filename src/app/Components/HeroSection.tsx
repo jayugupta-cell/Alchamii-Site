@@ -21,7 +21,7 @@ const slides = [
     id: 1,
     image: "/Herosliderfirst.png",
     alt: "Professional business team discussing financial strategy",
-    eyebrow: "Established in the UAE in 1994",
+    eyebrow: "Established in the UAE in 2021",
     heading:
       "Chartered Accountant in Dubai for Businesses That Think Ahead.",
     description:

@@ -132,7 +132,11 @@ function Navbar() {
 
         <div className="Fta-info hidden md:flex justify-start">
           <span className="font-light text-xs text-white">
-            FTA Tax Agency · TAN 30004113
+             <IconInfo icon={<MapPin size={16} />}>Tamani Art offices
+9th Floor 
+Office No. 965D
+Business Bay 
+Dubai (UAE)</IconInfo>
           </span>
         </div>
 
@@ -141,13 +145,7 @@ function Navbar() {
         <div className="info-box flex justify-end gap-4 w-full md:w-auto">
           {/* Location - Desktop */}
 
-          <div className="hidden lg:flex">
-            <IconInfo icon={<MapPin size={16} />}>Tamani Art offices
-9th Floor 
-Office No. 965D
-Business Bay 
-Dubai (UAE)</IconInfo>
-          </div>
+          
 
           {/* Email - Tablet and Desktop */}
 

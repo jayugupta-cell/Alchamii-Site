@@ -116,7 +116,7 @@ function page() {
       />
 
        <AboutFAQSection
-        eyebrow="ABOUT SAIF"
+        eyebrow="ABOUT Alchamii"
         heading="Questions about our firm and services."
         description="Learn more about our experience, the businesses we support and how we approach professional engagements."
         faqs={aboutFAQs}
