@@ -89,7 +89,8 @@ export const servicePage = defineType({
         { type: "stepsCardSection"},
         { type: "headingDescriptionSection"},
         { type: "faqSection" },
-        { type: "ctaSection" }
+        { type: "ctaSection" },
+         {type : 'onlyHeadingAndDescription' }
       ],
     }),
   ],

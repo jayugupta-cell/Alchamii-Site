@@ -1,3 +1,4 @@
+import { PortableTextBlock } from "sanity";
 
 export type HeroSectionData = {
   _key?: string;
@@ -120,7 +121,25 @@ export type ctaSectionData = {
   description: string;
   buttonLink: string;
   buttonText: string;
-}
+};
+
+
+export type OnlyHeadingAndDescription = {
+  _key: string;
+  _type: "onlyHeadingAndDescription";
+  backgroundColor: string;
+  eyebrow: string;
+  heading: string;
+  description: PortableTextBlock[];
+  showImage?: boolean;
+  image?: {
+    asset: {
+      _ref: string;
+      _type: "reference";
+    };
+    alt?: string;
+  };
+};
 
 export type ServiceCategory =
   | "audit"
@@ -142,7 +161,8 @@ export type ServiceSection =
   | StepsCardSectionData
   | HeadingDescriptionData
   | FAQSectionData
-  | ctaSectionData;
+  | ctaSectionData
+  | OnlyHeadingAndDescription;
 
 
 export type ServicePage = {

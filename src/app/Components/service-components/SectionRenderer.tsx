@@ -8,11 +8,13 @@ import type {
   StepsCardSectionData,
   HeadingDescriptionData,
   FAQSectionData,
-  ctaSectionData
+  ctaSectionData,
+  OnlyHeadingAndDescription
 } from "@/types/servicePage";
 import StepsCardSection from "./StepsCardSection";
 import HeadingDescriptionSection from "./HeadingDescriptionSection";
 import CTASection from "./CTASection";
+import OnlyHeaderAndDescription from "./OnlyHeaderAndDescription";
 
 type Props = {
   sections: (
@@ -22,6 +24,7 @@ type Props = {
     | HeadingDescriptionData
     | FAQSectionData
     | ctaSectionData
+    | OnlyHeadingAndDescription
   )[];
 };
 
@@ -66,10 +69,15 @@ export default function SectionRenderer({ sections }: Props) {
             return (
               <FAQSection key={section._key} {...section}/>
             );
+
+            case "onlyHeadingAndDescription" : 
+            return (
+              <OnlyHeaderAndDescription key={section._key} {...section}/>
+            );
             case "ctaSection" : 
             return (
               <CTASection key={section._key} {...section}/>
-            )
+            );
           default:
             return null;
         }

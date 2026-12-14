@@ -77,7 +77,19 @@ export const servicePageQuery = `*[
       }
     },
 
+    _type == "onlyHeadingAndDescription" => {
+  backgroundColor,
+  eyebrow,
+  heading,
+  description,
+  showImage,
+  image {
+    asset,
+    alt
+  }
+},
     // CTA Section
+
     _type == "ctaSection" => {
       backgroundColor,
       eyebrow,
@@ -88,7 +100,6 @@ export const servicePageQuery = `*[
     }
   }
 }`;
-
 
 export const blogPageQuery = `*[
   _type == "blogPage" &&
