@@ -207,7 +207,7 @@ Dubai (UAE)</IconInfo>
             {/* Audit Dropdown */}
 
             <NavSection
-              label="Audit"
+              label="Audit & Assurance"
               columns={auditColumns}
               layout="wide"
               isOpen={activeMenu === "audit"}

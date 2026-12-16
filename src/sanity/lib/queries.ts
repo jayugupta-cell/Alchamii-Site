@@ -17,6 +17,8 @@ export const servicePageQuery = `*[
     heading,
     description,
     backgroundColor,
+    buttonText,
+    buttonLink,
 
     image {
       asset,

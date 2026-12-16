@@ -1,22 +1,19 @@
 export const auditColumns = [
    {
-    heading: "Accounting Services",
+    heading: "Audit Services",
     links: [
-      { label: "Accounting services in Dubai", href: "/services/accounting" },
-      { label: "Bookkeeping", href: "/services/bookkeeping" },
-      { label: "Financial reporting", href: "/services/financial-reporting" },
-      { label: "Payroll services", href: "/services/payroll" },
-    ],
+      { label: "Audit Service", href: "/services/accounting" },
+      { label: "Annual Financial Statement Audit", href: "/services/bookkeeping" },
+      { label: "LLC Audit", href: "/services/financial-reporting" },
+      { label: "Interal Audit", href: "/interal/" },
+      { label: "Free Zone Audit", href: "/Freezone/audit"},
+      { label: "Forensic Audit", href: "##"},
+      { label: "AML Compliance Support", href: "###"},
+      { label: "Sales Audit", href: "#####"},
+      { label: "Financial Due Diligence", href: "#########"},
+    ]
   },
-  {
-    heading: "Specialist Accounting",
-    links: [
-      { label: "Management accounting", href: "/services/management-accounting" },
-      { label: "Outsourced accounting", href: "/services/outsourced-accounting" },
-      { label: "CFO services", href: "/services/cfo" },
-      { label: "View all services →", href: "/services/accounting" },
-    ],
-  },
+  
 ];
 
 
