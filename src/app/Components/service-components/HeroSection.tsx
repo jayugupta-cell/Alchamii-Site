@@ -74,7 +74,7 @@ export default function HeroSection({
                 src={urlFor(image).width(1200).url()}
                 alt={image.alt || heading}
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>

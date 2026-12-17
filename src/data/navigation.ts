@@ -2,7 +2,7 @@ export const auditColumns = [
    {
     heading: "Audit Services",
     links: [
-      { label: "Audit Service", href: "/services/accounting" },
+      { label: "Audit Service", href: "/services/audit/audit-services-in-dubai-and-the-uae" },
       { label: "Annual Financial Statement Audit", href: "/services/bookkeeping" },
       { label: "LLC Audit", href: "/services/financial-reporting" },
       { label: "Interal Audit", href: "/interal/" },
