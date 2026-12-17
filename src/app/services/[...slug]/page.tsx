@@ -1,9 +1,11 @@
+
 import { notFound } from "next/navigation";
 
 import { client } from "@/sanity/lib/client";
 import { servicePageQuery } from "@/sanity/lib/queries";
 
 import SectionRenderer from "@/app/Components/service-components/SectionRenderer";
+
 import type { ServicePage } from "@/types/servicePage";
 
 type Props = {
@@ -13,38 +15,18 @@ type Props = {
 };
 
 export default async function ServicePageRoute({ params }: Props) {
-  const { slug: segments } = await params;
+  const { slug } = await params;
 
-  let category: string;
-  let subcategory: string | undefined;
-  let currentSlug: string;
+  // Get only the final URL segment
+  const currentSlug = slug[slug.length - 1];
 
-  if (segments.length === 2) {
-    // /services/accounting/service-slug
-    [category, currentSlug] = segments;
-  } else if (segments.length === 3) {
-    // /services/tax/vat/service-slug
-    [category, subcategory, currentSlug] = segments;
-  } else {
-    notFound();
-  }
-
+  // Fetch matching Sanity document
   const page: ServicePage | null = await client.fetch(
     servicePageQuery,
     { slug: currentSlug }
   );
 
   if (!page) {
-    notFound();
-  }
-
-  // Validate category
-  if (page.category !== category) {
-    notFound();
-  }
-
-  // Validate subcategory
-  if (page.subcategory !== subcategory) {
     notFound();
   }
 
