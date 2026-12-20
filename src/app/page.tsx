@@ -9,6 +9,30 @@ import SectorExperience from "./Components/SectorExperience";
 import LocationsSection from "./Components/LocationsSection";
 import ServiceSection from "./Components/ServiceSection";
 import FreeZoneSection from "./Components/FreeZoneSection";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://thealchamii.com"),
+
+  title: {
+    default: "The Alchamii | Chartered Accountants in Dubai",
+    template: "%s | The Alchamii",
+  },
+
+  description:
+    "Professional audit, accounting, taxation and financial advisory services in Dubai and the UAE.",
+
+  openGraph: {
+    type: "website",
+    siteName: "The Alchamii",
+    locale: "en_AE",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 export default function Home() {
   return (

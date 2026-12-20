@@ -90,7 +90,8 @@ export const servicePage = defineType({
         { type: "headingDescriptionSection"},
         { type: "faqSection" },
         { type: "ctaSection" },
-         {type : 'onlyHeadingAndDescription' }
+         {type : 'onlyHeadingAndDescription' },
+         {type : "bulletPointCardSection"}
       ],
     }),
   ],

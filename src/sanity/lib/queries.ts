@@ -99,7 +99,21 @@ export const servicePageQuery = `*[
       description,
       buttonText,
       buttonLink
-    }
+    },
+     _type == "bulletPointCardSection" => {
+      backgroundColor,
+      eyebrow,
+      heading,
+      descriptions[] {
+        _key,
+        text
+      },
+      bulletPointCard[] {
+        _key,
+        cardHeading,
+        cardBullets
+      }
+    },
   }
 }`;
 

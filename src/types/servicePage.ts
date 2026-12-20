@@ -141,6 +141,23 @@ export type OnlyHeadingAndDescription = {
   };
 };
 
+export type bulletPointCardSectionData = {
+  _key: string,
+  _type: "bulletPointCardSection",
+  backgroundColor: string,
+  eyebrow: string,
+  heading: string,
+  descriptions: {
+    _key: string;
+    text: string;
+  }[];
+  bulletPointCard? : {
+    _key: string,
+    cardHeading: string,
+    cardBullets: string[]   
+  }[]
+}
+
 export type ServiceCategory =
   | "audit"
   | "accounting"
@@ -162,7 +179,8 @@ export type ServiceSection =
   | HeadingDescriptionData
   | FAQSectionData
   | ctaSectionData
-  | OnlyHeadingAndDescription;
+  | OnlyHeadingAndDescription
+  | bulletPointCardSectionData;
 
 
 export type ServicePage = {

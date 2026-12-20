@@ -80,7 +80,7 @@ export const borderCardSection = defineType({
       title: "Border Cards",
       type: "array",
       of: [{ type: "bordercard" }],
-      validation: (Rule) => Rule.required().min(2).max(5),
+      validation: (Rule) => Rule.required().min(2).max(10),
     }),
     defineField({
       name: "showColorStrip",

@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import AboutHeroSection from "../Components/AboutHeroSection";
 import ServicesStrip from "../Components/ServicesStrip";
 import SplitContentSection from "../Components/SplitContentSection";
@@ -7,6 +8,16 @@ import ProcessSection from "../Components/ProcessSection";
 import CTASection from "../Components/CTASection";
 import AboutFAQSection from "../Components/AboutFAQSection";
 import { aboutFAQs } from "@/data/aboutFAQs";
+
+
+export const metadata: Metadata = {
+  title: "About Us | The Alchamii",
+  description:
+    "Learn about The Alchamii, a Dubai-based chartered accountancy firm providing audit, accounting, tax and business advisory services.",
+  alternates: {
+    canonical: "https://thealchamii.com/about",
+  },
+};
 
 function page() {
   return (

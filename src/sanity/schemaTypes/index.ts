@@ -12,6 +12,7 @@ import { ctaSection } from "./blocks/ctaSection";
 import { blogHeroSection } from "./blocks/blog/blogHeroSection";
 import { blogArticle } from "./blocks/blog/blogArticle";
 import { onlyHeadingAndDescription } from "./blocks/onlyHeadingAndDescription";
+import { bulletPointCard, bulletPointsCardSection } from "./blocks/bulletPointCardSection";
 
 
 export const schema: { types: SchemaTypeDefinition[] } = {
@@ -29,7 +30,9 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     blogpage,
     blogHeroSection,
     blogArticle,
-    onlyHeadingAndDescription
+    onlyHeadingAndDescription,
+    bulletPointCard,
+    bulletPointsCardSection
 
   ],
 };
