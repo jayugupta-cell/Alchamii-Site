@@ -21,14 +21,9 @@ export const metadata: Metadata = {
   description: "Professional auditing and accounting services in UAE.",
 
   icons: {
-    icon: [
-      {
-        url: "/logo/favicon.png?v=2",
-        type: "image/png",
-      },
-    ],
-    shortcut: "/logo/favicon.png?v=2",
-    apple: "/logo/favicon.png?v=2",
+    icon: "/logo/favicon.png",
+    shortcut: "/logo/favicon.png",
+    apple: "/logo/favicon.png",
   },
 };
 

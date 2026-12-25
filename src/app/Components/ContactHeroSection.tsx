@@ -103,7 +103,10 @@ export default function ContactHeroSection() {
 
               {/* Address */}
               <p className="mt-5! border-b! border-[#D6DDE5]! pb-3! text-sm! leading-[1.8]! text-[#536174]! md:text-base!">
-                Office 1106, The Prism
+                Tamani Art offices
+9th Floor 
+Office No. 965D
+
                 <br />
                 Business Bay, Dubai, UAE
               </p>
@@ -140,7 +143,7 @@ export default function ContactHeroSection() {
               <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
 
                 <Link
-                  href="https://wa.me/97144518600"
+                  href="https://wa.me/+971558097727"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-1 text-sm font-semibold text-[#087F91] underline underline-offset-4 transition-colors hover:text-[#123B68]"
