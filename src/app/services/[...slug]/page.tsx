@@ -1,5 +1,4 @@
-
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 
 import { client } from "@/sanity/lib/client";
 import { servicePageQuery } from "@/sanity/lib/queries";
@@ -17,10 +16,8 @@ type Props = {
 export default async function ServicePageRoute({ params }: Props) {
   const { slug } = await params;
 
-  // Get only the final URL segment
   const currentSlug = slug[slug.length - 1];
 
-  // Fetch matching Sanity document
   const page: ServicePage | null = await client.fetch(
     servicePageQuery,
     { slug: currentSlug }
@@ -28,6 +25,14 @@ export default async function ServicePageRoute({ params }: Props) {
 
   if (!page) {
     notFound();
+  }
+
+  const correctUrl = `/services/${page.category}/${page.slug.current}`;
+
+  const currentUrl = `/services/${slug.join("/")}`;
+
+  if (currentUrl !== correctUrl) {
+    redirect(correctUrl);
   }
 
   return (
