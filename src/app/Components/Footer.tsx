@@ -95,8 +95,7 @@ function Footer() {
           </Link>
 
           <p className="footer-description">
-            Chartered Accountants providing audit, accounting,
-            VAT, corporate tax and advisory services across the UAE.
+            The Alchamii Auditing of Accounts LLC is an independent private accounting, auditing and tax consultancy firm based in Dubai, UAE. We are not a government entity and are not affiliated with any government authority.
           </p>
 
           <div className="footer-contact">
