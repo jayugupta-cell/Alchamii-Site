@@ -22,6 +22,23 @@ export const blogpage = defineType({
       },
       validation: (Rule) => Rule.required(),
     }),
+
+    defineField({
+      name: "featureImage",
+      title: "Feature Image",
+      type: "image",
+      options: {
+        hotspot: true,
+      },
+
+      fields: [
+        defineField({
+          name: "alt",
+          title: "Alternative Text",
+          type: "string",
+        }),
+      ],
+    }),
     
 
     defineField({
@@ -35,11 +52,26 @@ export const blogpage = defineType({
           { title: "Tax Services", value: "tax" },
           { title: "Business & Financial Advisory", value: "advisory" },
           { title: "Free Zone Services", value: "free-zone" },
+          { title: "Case Study", value: "case study"}
         ],
         layout: "dropdown",
       },
       validation: (Rule) => Rule.required(),
     }),
+
+    defineField({
+  name: "publishedAt",
+  title: "Published Date",
+  type: "datetime",
+  validation: (Rule) => Rule.required(),
+}),
+
+defineField({
+  name: "author",
+  title: "Author",
+  type: "string",
+  initialValue: "Alchamii Team",
+}),
 
     defineField({
       name: 'sections',

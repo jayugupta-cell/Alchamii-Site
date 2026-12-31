@@ -155,3 +155,23 @@ export const blogPageQuery = `*[
     }
   }
 }`;
+
+
+export const allBlogsQuery = `*[
+  _type == "blogPage" &&
+  !(_id in path("drafts.**"))
+] | order(publishedAt desc) {
+  _id,
+  title,
+  slug,
+  category,
+  publishedAt,
+  author,
+
+  featureImage {
+    asset-> {
+      url
+    },
+    alt
+  }
+}`;
