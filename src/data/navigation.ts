@@ -152,9 +152,7 @@ export const freeZoneColumns = [
   {
     heading: "Sharjah & Northern Emirates",
     links: [
-      { label: "SAIF Zone", href: "/free-zones/saif-zone" },
       { label: "Hamriyah Free Zone", href: "/free-zones/hamriyah" },
-      { label: "Shams", href: "/free-zones/shams" },
       { label: "RAKEZ / Ras Al Khaimah", href: "/free-zones/rakez" },
       { label: "Ajman Free Zone", href: "/free-zones/ajman" },
     ],

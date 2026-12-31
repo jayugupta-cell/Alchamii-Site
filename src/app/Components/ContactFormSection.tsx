@@ -81,7 +81,7 @@ export default function ContactFormSection() {
               <p className="mt-8 text-sm leading-[1.8] text-[#536174]">
                 If the form does not load,{" "}
                 <a
-                  href="mailto:info@saifaudit.com"
+                  href="mailto:jayesshguptaa@thealchamii.com"
                   className="text-[#087F91] underline underline-offset-4"
                 >
                   email us directly
@@ -91,7 +91,7 @@ export default function ContactFormSection() {
                   href="mailto:info@saifaudit.com"
                   className="text-[#087F91] underline underline-offset-4"
                 >
-                  info@saifaudit.com
+                 jayesshguptaa@thealchamii.com
                 </a>.
               </p>
             </FadeUp>

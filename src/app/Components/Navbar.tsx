@@ -267,7 +267,7 @@ Dubai (UAE)</IconInfo>
               style={{ fontWeight: 500 }}
               onClick={closeMenu}
             >
-              Insights
+            Blog
             </Link>
           </nav>
 
