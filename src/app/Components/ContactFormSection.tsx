@@ -65,7 +65,7 @@ export default function ContactFormSection() {
               <ContactOption
                 label="Have a short question?"
                 text="WhatsApp us"
-                href="https://wa.me/97144518600"
+                href="https://wa.me/+971558097727"
                 external
               />
 

@@ -24,7 +24,7 @@ export const accountingColumns = [
       { label: "Accounting & bookkeeping", href: "/services/accounting" },
       { label: "Outsourced accounting", href: "/services/outsourced-accounting" },
       { label: "Catch-up bookkeeping", href: "/services/catch-up-bookkeeping" },
-      { label: "Accounts payable & receivable", href: "/services/accounts-payable" },
+      { label: "Accounts payable & receivable", href: "/services/accounting/accounts-payable-and-receivable-services-in-dubai" },
       { label: "Monthly management reporting", href: "/services/management-reporting" },
       { label: "Year-end financial statements", href: "/services/financial-statements" },
       { label: "Payroll services", href: "/services/payroll" },
@@ -91,8 +91,12 @@ export const advisoryColumns = [
     heading: "Business & Financial Advisory",
     links: [
       {
-        label: "Business setup & company formation",
-        href: "/services/business-setup",
+        label: "Business setup",
+        href: "/services/advisory/financial-advisory-services-in-dubai",
+      },
+      {
+        label:"Company Formation",
+        href: "/services/advisory/company-formation-in-dubai"
       },
       {
         label: "Due diligence",
